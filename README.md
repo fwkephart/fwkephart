@@ -11,10 +11,8 @@ modeling, data visualization, and inventory management.
 Python · pandas · scikit-learn · Excel · Tableau · JobBOSS² · SQL
 
 ### Portfolio Projects
-- **Customer Churn Prediction** — Exploring customer behavior and comparing
-  machine learning models to identify customers at risk of leaving.
-- **Retail Coupon Analysis** — A group project examining coupon redemption,
-  customer spending, and demographic patterns.
+- **[Customer Churn Prediction](https://github.com/fwkephart/customer-churn-analysis)** — Exploring customer behavior and comparing models to identify customers at risk of leaving.
+- **[Retail Coupon Analysis](https://github.com/fwkephart/retail-coupon-analysis)** — A group project examining coupon redemption, customer spending, and demographic patterns.
 
 ### Experience
 At BB&H Tool Company, an AS9100D-certified precision manufacturer, I developed a digital inventory location-tracking system in JobBOSS². I assigned unique Smart IDs that connected hardware and finished-goods records to on-hand quantities and physical storage locations. I also organized equipment calibration records in Excel, with status tracking and links to scanned certificates.
